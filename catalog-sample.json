@@ -1,0 +1,14 @@
+[
+  {
+    "assunto": "ASS-LP-01",
+    "titulo": "Guia Interativo — Compreensão e Interpretação de Textos (SELECON)",
+    "tipo": "HTML interativo",
+    "descricao": "Diferença prática entre compreensão e interpretação, 5 pegadinhas clássicas da SELECON, checklist de leitura e 3 exercícios rápidos de fixação.",
+    "url": "https://jamesvbs.github.io/missao-aprovacao-materiais/disciplinas/LP/ASS-LP-01/",
+    "duracaoMin": 20,
+    "ordemEstudo": 1,
+    "obrigatorio": true,
+    "modoAcesso": "iframe",
+    "publicado": false
+  }
+]
