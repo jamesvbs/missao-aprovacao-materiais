@@ -1,0 +1,10 @@
+{
+  "name": "missao-aprovacao-materiais",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Biblioteca estatica externa de materiais pedagogicos — Missao Aprovacao (Barra do Garcas)",
+  "scripts": {
+    "add-material": "node scripts/add-material.js",
+    "validate": "node scripts/add-material.js --validate-only"
+  }
+}
